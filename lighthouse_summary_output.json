@@ -1,0 +1,165 @@
+{
+  "scores": {},
+  "oportunidades": [
+    {
+      "id": "redirects-http",
+      "titulo": "Redirects HTTP traffic to HTTPS",
+      "score": 0.57
+    },
+    {
+      "id": "largest-contentful-paint",
+      "titulo": "Largest Contentful Paint",
+      "score": 0.83
+    },
+    {
+      "id": "speed-index",
+      "titulo": "Speed Index",
+      "score": 0.39
+    },
+    {
+      "id": "total-blocking-time",
+      "titulo": "Total Blocking Time",
+      "score": 0.53
+    },
+    {
+      "id": "max-potential-fid",
+      "titulo": "Max Potential First Input Delay",
+      "score": 0.69
+    },
+    {
+      "id": "errors-in-console",
+      "titulo": "Browser errors were logged to the console",
+      "score": 0.0
+    },
+    {
+      "id": "interactive",
+      "titulo": "Time to Interactive",
+      "score": 0.01
+    },
+    {
+      "id": "user-timings",
+      "titulo": "User Timing marks and measures",
+      "score": 0.0
+    },
+    {
+      "id": "third-party-cookies",
+      "titulo": "Uses third-party cookies",
+      "score": 0.0
+    },
+    {
+      "id": "mainthread-work-breakdown",
+      "titulo": "Minimize main-thread work",
+      "score": 0.0
+    },
+    {
+      "id": "bootup-time",
+      "titulo": "Reduce JavaScript execution time",
+      "score": 0.0
+    },
+    {
+      "id": "non-composited-animations",
+      "titulo": "Avoid non-composited animations",
+      "score": 0.5
+    },
+    {
+      "id": "bypass",
+      "titulo": "The page contains a heading, skip link, or landmark region",
+      "score": 0.0
+    },
+    {
+      "id": "heading-order",
+      "titulo": "Heading elements are not in a sequentially-descending order",
+      "score": 0.0
+    },
+    {
+      "id": "image-redundant-alt",
+      "titulo": "Image elements do not have `[alt]` attributes that are redundant text.",
+      "score": 0.0
+    },
+    {
+      "id": "link-name",
+      "titulo": "Links do not have a discernible name",
+      "score": 0.0
+    },
+    {
+      "id": "link-in-text-block",
+      "titulo": "Links rely on color to be distinguishable.",
+      "score": 0.0
+    },
+    {
+      "id": "svg-img-alt",
+      "titulo": "SVG elements with an `img` role have an accessible text alternative",
+      "score": 0.5
+    },
+    {
+      "id": "unminified-javascript",
+      "titulo": "Minify JavaScript",
+      "score": 0.5
+    },
+    {
+      "id": "unused-css-rules",
+      "titulo": "Reduce unused CSS",
+      "score": 0.5
+    },
+    {
+      "id": "unused-javascript",
+      "titulo": "Reduce unused JavaScript",
+      "score": 0.5
+    },
+    {
+      "id": "inspector-issues",
+      "titulo": "Issues were logged in the `Issues` panel in Chrome Devtools",
+      "score": 0.0
+    },
+    {
+      "id": "canonical",
+      "titulo": "Document has a valid `rel=canonical`",
+      "score": 0.0
+    },
+    {
+      "id": "cache-insight",
+      "titulo": "Use efficient cache lifetimes",
+      "score": 0.5
+    },
+    {
+      "id": "document-latency-insight",
+      "titulo": "Document request latency",
+      "score": 0.0
+    },
+    {
+      "id": "font-display-insight",
+      "titulo": "Font display",
+      "score": 0.0
+    },
+    {
+      "id": "forced-reflow-insight",
+      "titulo": "Forced reflow",
+      "score": 0.0
+    },
+    {
+      "id": "image-delivery-insight",
+      "titulo": "Improve image delivery",
+      "score": 0.5
+    },
+    {
+      "id": "lcp-discovery-insight",
+      "titulo": "LCP request discovery",
+      "score": 0.5
+    },
+    {
+      "id": "network-dependency-tree-insight",
+      "titulo": "Network dependency tree",
+      "score": 0.0
+    },
+    {
+      "id": "render-blocking-insight",
+      "titulo": "Render-blocking requests",
+      "score": 0.0
+    },
+    {
+      "id": "first-contentful-paint",
+      "titulo": "Accessibility",
+      "score": 0.84
+    }
+  ]
+}
